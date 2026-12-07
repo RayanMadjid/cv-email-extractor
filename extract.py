@@ -29,7 +29,11 @@ def check(email, result):
 
     if phone:
         email_digits = digits(email)
-        if len(digits(phone)) < 6 or digits(phone) not in email_digits:
+        if re.search(r"[A-Za-z]", phone) or len(digits(phone)) < 8:
+            # Letters (e.g. "5X XXX XX89") or too few digits: masked or incomplete.
+            notes.append(f"phone {phone!r} masked or incomplete, removed")
+            phone = None
+        elif digits(phone) not in email_digits:
             # The model returned a number that is not in the email: invented.
             notes.append(f"phone {phone!r} not in email, removed")
             phone = None
