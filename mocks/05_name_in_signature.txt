@@ -1,0 +1,13 @@
+From: noreply-careers@jobportal.example.com
+Subject: New applicant forwarded from JobPortal
+
+You have received a new application.
+
+---------- Forwarded message ----------
+hey, saw ur opening for AI automation intern, im studying data science and
+built a few chatbots with LangChain. no visa info yet, my company would have
+to check. call me anytime +33 6 12 34 56 78
+
+--
+Lucas Moreau
+Student, EPITA Paris
