@@ -71,6 +71,6 @@ All candidates, addresses and numbers are fictional.
 
 ## Known limits
 
-- The visa column is often copied word for word rather than summarised, and for `05` the model kept the candidate's phrase "my company would have to check" without understanding it.
+- The visa column is often copied word for word rather than summarised. The model also misread two of them: for `04` it wrote "his family residence visa" instead of her husband's, and for `05` it kept "my company would have to check" without understanding it. The checks only verify facts like phone numbers, not meaning, so these errors pass.
 - Name capitalisation is not normalised (`PRIYA NAIR`).
 - Only the Ollama provider has been run; the Gemini and Claude providers follow their API formats but are untested.
